@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "run": "202612040500",
-  "generatedAt": "2026-12-04T05:15:31.507Z",
+  "run": "202612040600",
+  "generatedAt": "2026-12-04T06:15:32.976Z",
   "source": "https://data.geo.admin.ch/api/stac/v1/collections/ch.meteoschweiz.ogd-local-forecasting",
   "license": "CC-BY-4.0",
   "points": [
@@ -4723,7 +4723,7 @@
     },
     {
       "id": "681",
-      "name": "Piz Vadret",
+      "name": "Piz Vadret (Samedan)",
       "altitude": 3199,
       "lat": 46.508839,
       "lng": 9.950853,
@@ -4768,7 +4768,7 @@
     },
     {
       "id": "686",
-      "name": "Piz Vadret",
+      "name": "Piz Vadret (Zernez)",
       "altitude": 3229,
       "lat": 46.687031,
       "lng": 9.9627,
@@ -5245,7 +5245,7 @@
     },
     {
       "id": "739",
-      "name": "Breithorn",
+      "name": "Breithorn (Lauterbrunnen)",
       "altitude": 3780,
       "lat": 46.478522,
       "lng": 7.8768,
@@ -5308,7 +5308,7 @@
     },
     {
       "id": "746",
-      "name": "Breithorn",
+      "name": "Breithorn (Blatten)",
       "altitude": 3785,
       "lat": 46.41895,
       "lng": 7.893861,
@@ -6082,7 +6082,7 @@
     },
     {
       "id": "832",
-      "name": "Breithorn",
+      "name": "Breithorn (Zermatt)",
       "altitude": 4164,
       "lat": 45.940997,
       "lng": 7.74775,
