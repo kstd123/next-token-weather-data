@@ -1,8 +1,8 @@
 {
   "version": 1,
   "pointId": "381800",
-  "run": "202612050600",
-  "generatedAt": "2026-12-05T06:15:33.879Z",
+  "run": "202612050800",
+  "generatedAt": "2026-12-05T08:15:31.587Z",
   "hours": [
     {
       "time": "2026-12-04T21:00:00Z",
@@ -87,63 +87,63 @@
     },
     {
       "time": "2026-12-05T06:00:00Z",
-      "temperature": -0.5,
+      "temperature": -0.4,
       "wind": 2.5,
-      "gust": 5.9,
+      "gust": 7.3,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 101
     },
     {
       "time": "2026-12-05T07:00:00Z",
-      "temperature": 0.2,
-      "wind": 2.5,
-      "gust": 7.1,
+      "temperature": -0.1,
+      "wind": 2,
+      "gust": 7.2,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 101
     },
     {
       "time": "2026-12-05T08:00:00Z",
-      "temperature": 0.5,
-      "wind": 2,
-      "gust": 7.7,
+      "temperature": 0,
+      "wind": 2.4,
+      "gust": 6.2,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 101
     },
     {
       "time": "2026-12-05T09:00:00Z",
-      "temperature": 0.9,
-      "wind": 1.6,
-      "gust": 7.4,
+      "temperature": 0.5,
+      "wind": 2,
+      "gust": 6.1,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 1
     },
     {
       "time": "2026-12-05T10:00:00Z",
-      "temperature": 1.2,
-      "wind": 1.2,
-      "gust": 5.5,
+      "temperature": 0.9,
+      "wind": 1.9,
+      "gust": 6.6,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 1
     },
     {
       "time": "2026-12-05T11:00:00Z",
-      "temperature": 1.6,
-      "wind": 0.9,
-      "gust": 3.6,
+      "temperature": 1.4,
+      "wind": 1.7,
+      "gust": 6.5,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 1
     },
     {
       "time": "2026-12-05T12:00:00Z",
-      "temperature": 1.8,
-      "wind": 3.6,
-      "gust": 5.2,
+      "temperature": 1.7,
+      "wind": 1.4,
+      "gust": 5.1,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 1
@@ -151,8 +151,8 @@
     {
       "time": "2026-12-05T13:00:00Z",
       "temperature": 1.8,
-      "wind": 3.8,
-      "gust": 5.6,
+      "wind": 1.1,
+      "gust": 3.8,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 1
@@ -168,7 +168,7 @@
     },
     {
       "time": "2026-12-05T15:00:00Z",
-      "temperature": 1.5,
+      "temperature": 1.6,
       "wind": 3.8,
       "gust": 5.7,
       "rainProbability": 0,
@@ -186,7 +186,7 @@
     },
     {
       "time": "2026-12-05T17:00:00Z",
-      "temperature": 0.7,
+      "temperature": 0.8,
       "wind": 3.6,
       "gust": 5.6,
       "rainProbability": 0,
@@ -195,7 +195,7 @@
     },
     {
       "time": "2026-12-05T18:00:00Z",
-      "temperature": 0.2,
+      "temperature": 0.3,
       "wind": 3.5,
       "gust": 6.1,
       "rainProbability": 0,
@@ -258,7 +258,7 @@
     },
     {
       "time": "2026-12-06T01:00:00Z",
-      "temperature": -2.6,
+      "temperature": -2.7,
       "wind": 3.5,
       "gust": 5,
       "rainProbability": 0,
@@ -267,7 +267,7 @@
     },
     {
       "time": "2026-12-06T02:00:00Z",
-      "temperature": -2.9,
+      "temperature": -3,
       "wind": 3.2,
       "gust": 4.4,
       "rainProbability": 0,
@@ -285,7 +285,7 @@
     },
     {
       "time": "2026-12-06T04:00:00Z",
-      "temperature": -3.3,
+      "temperature": -3.4,
       "wind": 3,
       "gust": 4.4,
       "rainProbability": 0,
@@ -303,7 +303,7 @@
     },
     {
       "time": "2026-12-06T06:00:00Z",
-      "temperature": -3.1,
+      "temperature": -3.2,
       "wind": 3.3,
       "gust": 5.2,
       "rainProbability": 0,
@@ -339,7 +339,7 @@
     },
     {
       "time": "2026-12-06T10:00:00Z",
-      "temperature": -1.1,
+      "temperature": -1.2,
       "wind": 3.3,
       "gust": 4.7,
       "rainProbability": 0,
@@ -1041,7 +1041,7 @@
     },
     {
       "time": "2026-12-09T16:00:00Z",
-      "temperature": 1.2,
+      "temperature": 1.1,
       "wind": 3.9,
       "gust": 10.4,
       "rainProbability": 51,
@@ -1059,7 +1059,7 @@
     },
     {
       "time": "2026-12-09T18:00:00Z",
-      "temperature": 0.9,
+      "temperature": 0.8,
       "wind": 3.8,
       "gust": 13,
       "rainProbability": 53,
@@ -1086,7 +1086,7 @@
     },
     {
       "time": "2026-12-09T21:00:00Z",
-      "temperature": 0.6,
+      "temperature": 0.5,
       "wind": 3.7,
       "gust": 9.7,
       "rainProbability": 55,
@@ -1095,7 +1095,7 @@
     },
     {
       "time": "2026-12-09T22:00:00Z",
-      "temperature": 0.7,
+      "temperature": 0.6,
       "wind": 3.7,
       "gust": 12.4,
       "rainProbability": 65,
@@ -1104,7 +1104,7 @@
     },
     {
       "time": "2026-12-09T23:00:00Z",
-      "temperature": 0.8,
+      "temperature": 0.7,
       "wind": 3.5,
       "gust": 9.5,
       "rainProbability": 65,
@@ -1126,48 +1126,48 @@
       "wind": 3.3,
       "gust": 13.5,
       "rainProbability": 59,
-      "lowCloud": 89,
+      "lowCloud": 92,
       "symbol": 118
     },
     {
       "time": "2026-12-10T02:00:00Z",
-      "temperature": 1.3,
+      "temperature": 1.4,
       "wind": 3,
       "gust": 11.6,
       "rainProbability": 57,
-      "lowCloud": 91,
+      "lowCloud": 94,
       "symbol": 118
     },
     {
       "time": "2026-12-10T03:00:00Z",
-      "temperature": 1.5,
+      "temperature": 1.6,
       "wind": 3.5,
       "gust": 11.6,
       "rainProbability": 45,
-      "lowCloud": 93,
-      "symbol": 115
+      "lowCloud": 96,
+      "symbol": 114
     },
     {
       "time": "2026-12-10T04:00:00Z",
-      "temperature": 1.7,
+      "temperature": 1.8,
       "wind": 3,
       "gust": 13.1,
       "rainProbability": 49,
-      "lowCloud": 93,
+      "lowCloud": 95,
       "symbol": 114
     },
     {
       "time": "2026-12-10T05:00:00Z",
-      "temperature": 2,
+      "temperature": 2.1,
       "wind": 3,
       "gust": 12.8,
       "rainProbability": 49,
-      "lowCloud": 93,
+      "lowCloud": 95,
       "symbol": 114
     },
     {
       "time": "2026-12-10T06:00:00Z",
-      "temperature": 2.2,
+      "temperature": 2.4,
       "wind": 3.2,
       "gust": 12.9,
       "rainProbability": 39,
@@ -1176,47 +1176,47 @@
     },
     {
       "time": "2026-12-10T07:00:00Z",
-      "temperature": 2.6,
+      "temperature": 2.8,
       "wind": 3.4,
+      "gust": 12,
+      "rainProbability": 43,
+      "lowCloud": 92,
+      "symbol": 114
+    },
+    {
+      "time": "2026-12-10T08:00:00Z",
+      "temperature": 3.3,
+      "wind": 3.7,
       "gust": 12,
       "rainProbability": 43,
       "lowCloud": 91,
       "symbol": 114
     },
     {
-      "time": "2026-12-10T08:00:00Z",
-      "temperature": 3,
-      "wind": 3.7,
-      "gust": 12,
-      "rainProbability": 43,
-      "lowCloud": 88,
-      "symbol": 114
-    },
-    {
       "time": "2026-12-10T09:00:00Z",
-      "temperature": 3.5,
+      "temperature": 3.7,
       "wind": 4.2,
       "gust": 12.4,
       "rainProbability": 33,
-      "lowCloud": 85,
+      "lowCloud": 90,
       "symbol": 35
     },
     {
       "time": "2026-12-10T10:00:00Z",
-      "temperature": 3.9,
+      "temperature": 4.1,
       "wind": 4.1,
       "gust": 13.2,
       "rainProbability": 37,
-      "lowCloud": 84,
+      "lowCloud": 91,
       "symbol": 5
     },
     {
       "time": "2026-12-10T11:00:00Z",
-      "temperature": 4.3,
+      "temperature": 4.4,
       "wind": 4.9,
       "gust": 14.3,
       "rainProbability": 37,
-      "lowCloud": 84,
+      "lowCloud": 93,
       "symbol": 5
     },
     {
@@ -1225,70 +1225,70 @@
       "wind": 4.9,
       "gust": 14.1,
       "rainProbability": 29,
-      "lowCloud": 83,
+      "lowCloud": 95,
       "symbol": 35
     },
     {
       "time": "2026-12-10T13:00:00Z",
-      "temperature": 4.4,
+      "temperature": 4.2,
       "wind": 5.4,
       "gust": 14,
       "rainProbability": 33,
-      "lowCloud": 82,
+      "lowCloud": 92,
       "symbol": 35
     },
     {
       "time": "2026-12-10T14:00:00Z",
-      "temperature": 4.2,
+      "temperature": 3.8,
       "wind": 5.1,
       "gust": 14.1,
       "rainProbability": 35,
-      "lowCloud": 82,
+      "lowCloud": 90,
       "symbol": 35
     },
     {
       "time": "2026-12-10T15:00:00Z",
-      "temperature": 3.8,
+      "temperature": 3.2,
       "wind": 5.4,
       "gust": 14.7,
       "rainProbability": 29,
-      "lowCloud": 81,
+      "lowCloud": 88,
       "symbol": 35
     },
     {
       "time": "2026-12-10T16:00:00Z",
-      "temperature": 3.3,
+      "temperature": 2.7,
       "wind": 5.2,
       "gust": 14,
       "rainProbability": 31,
-      "lowCloud": 81,
+      "lowCloud": 90,
       "symbol": 35
     },
     {
       "time": "2026-12-10T17:00:00Z",
-      "temperature": 2.8,
+      "temperature": 2.2,
       "wind": 4.8,
       "gust": 13.1,
       "rainProbability": 31,
-      "lowCloud": 80,
+      "lowCloud": 91,
       "symbol": 35
     },
     {
       "time": "2026-12-10T18:00:00Z",
-      "temperature": 2.2,
+      "temperature": 1.8,
       "wind": 4.2,
       "gust": 12,
       "rainProbability": 33,
-      "lowCloud": 80,
+      "lowCloud": 93,
       "symbol": 135
     },
     {
       "time": "2026-12-10T19:00:00Z",
-      "temperature": 1.8,
+      "temperature": 1.5,
       "wind": 4.5,
       "gust": 11.9,
       "rainProbability": 43,
-      "lowCloud": 80,
+      "lowCloud": 92,
       "symbol": 114
     },
     {
@@ -1297,43 +1297,43 @@
       "wind": 3.9,
       "gust": 11.6,
       "rainProbability": 45,
-      "lowCloud": 80,
+      "lowCloud": 91,
       "symbol": 114
     },
     {
       "time": "2026-12-10T21:00:00Z",
-      "temperature": 1.2,
+      "temperature": 1.3,
       "wind": 3.6,
       "gust": 12.8,
       "rainProbability": 33,
-      "lowCloud": 81,
+      "lowCloud": 90,
       "symbol": 135
     },
     {
       "time": "2026-12-10T22:00:00Z",
-      "temperature": 1.1,
+      "temperature": 1.3,
       "wind": 3.6,
       "gust": 13.2,
       "rainProbability": 33,
-      "lowCloud": 81,
+      "lowCloud": 90,
       "symbol": 135
     },
     {
       "time": "2026-12-10T23:00:00Z",
-      "temperature": 1,
+      "temperature": 1.2,
       "wind": 3.4,
       "gust": 12.4,
       "rainProbability": 33,
-      "lowCloud": 82,
+      "lowCloud": 90,
       "symbol": 135
     },
     {
       "time": "2026-12-11T00:00:00Z",
-      "temperature": 1.1,
+      "temperature": 1.2,
       "wind": 3.3,
       "gust": 14.2,
       "rainProbability": 33,
-      "lowCloud": 82,
+      "lowCloud": 90,
       "symbol": 135
     },
     {
@@ -1342,52 +1342,52 @@
       "wind": 3.1,
       "gust": 12.7,
       "rainProbability": 53,
-      "lowCloud": 83,
+      "lowCloud": 91,
       "symbol": 114
     },
     {
       "time": "2026-12-11T02:00:00Z",
-      "temperature": 1.3,
+      "temperature": 1.2,
       "wind": 2.7,
       "gust": 12.9,
       "rainProbability": 55,
-      "lowCloud": 84,
+      "lowCloud": 92,
       "symbol": 114
     },
     {
       "time": "2026-12-11T03:00:00Z",
-      "temperature": 1.4,
+      "temperature": 1.2,
       "wind": 3.2,
       "gust": 12.7,
       "rainProbability": 55,
-      "lowCloud": 85,
+      "lowCloud": 93,
       "symbol": 114
     },
     {
       "time": "2026-12-11T04:00:00Z",
-      "temperature": 1.6,
+      "temperature": 1.3,
       "wind": 3.5,
       "gust": 12.7,
       "rainProbability": 57,
-      "lowCloud": 86,
+      "lowCloud": 94,
       "symbol": 114
     },
     {
       "time": "2026-12-11T05:00:00Z",
-      "temperature": 1.8,
+      "temperature": 1.6,
       "wind": 3.1,
       "gust": 13.4,
       "rainProbability": 57,
-      "lowCloud": 87,
+      "lowCloud": 95,
       "symbol": 114
     },
     {
       "time": "2026-12-11T06:00:00Z",
-      "temperature": 2.1,
+      "temperature": 1.9,
       "wind": 3.4,
       "gust": 13.7,
       "rainProbability": 57,
-      "lowCloud": 88,
+      "lowCloud": 96,
       "symbol": 114
     },
     {
@@ -1396,7 +1396,7 @@
       "wind": 3.6,
       "gust": 12.2,
       "rainProbability": 67,
-      "lowCloud": 88,
+      "lowCloud": 96,
       "symbol": 117
     },
     {
@@ -1405,26 +1405,26 @@
       "wind": 3.9,
       "gust": 12.5,
       "rainProbability": 65,
-      "lowCloud": 89,
+      "lowCloud": 96,
       "symbol": 117
     },
     {
       "time": "2026-12-11T09:00:00Z",
-      "temperature": 2.8,
+      "temperature": 2.9,
       "wind": 3.8,
       "gust": 12.6,
       "rainProbability": 49,
-      "lowCloud": 90,
-      "symbol": 14
+      "lowCloud": 95,
+      "symbol": 15
     },
     {
       "time": "2026-12-11T10:00:00Z",
-      "temperature": 2.9,
+      "temperature": 3,
       "wind": 3.8,
       "gust": 13.5,
       "rainProbability": 45,
-      "lowCloud": 91,
-      "symbol": 14
+      "lowCloud": 95,
+      "symbol": 15
     },
     {
       "time": "2026-12-11T11:00:00Z",
@@ -1432,318 +1432,318 @@
       "wind": 4,
       "gust": 14.6,
       "rainProbability": 47,
-      "lowCloud": 91,
-      "symbol": 14
+      "lowCloud": 95,
+      "symbol": 15
     },
     {
       "time": "2026-12-11T12:00:00Z",
-      "temperature": 3,
+      "temperature": 2.7,
       "wind": 4.9,
       "gust": 14.3,
       "rainProbability": 51,
-      "lowCloud": 92,
-      "symbol": 14
+      "lowCloud": 95,
+      "symbol": 15
     },
     {
       "time": "2026-12-11T13:00:00Z",
-      "temperature": 2.9,
+      "temperature": 2.4,
       "wind": 5.6,
       "gust": 15.1,
       "rainProbability": 65,
-      "lowCloud": 93,
-      "symbol": 17
+      "lowCloud": 95,
+      "symbol": 18
     },
     {
       "time": "2026-12-11T14:00:00Z",
-      "temperature": 2.8,
+      "temperature": 1.8,
       "wind": 5.8,
       "gust": 15.1,
       "rainProbability": 65,
-      "lowCloud": 93,
-      "symbol": 17
+      "lowCloud": 95,
+      "symbol": 18
     },
     {
       "time": "2026-12-11T15:00:00Z",
-      "temperature": 2.5,
+      "temperature": 1.2,
       "wind": 5.6,
       "gust": 14.7,
       "rainProbability": 43,
-      "lowCloud": 93,
-      "symbol": 14
+      "lowCloud": 95,
+      "symbol": 15
     },
     {
       "time": "2026-12-11T16:00:00Z",
-      "temperature": 2.3,
+      "temperature": 0.6,
       "wind": 4.7,
       "gust": 14.7,
       "rainProbability": 47,
-      "lowCloud": 94,
-      "symbol": 14
+      "lowCloud": 95,
+      "symbol": 15
     },
     {
       "time": "2026-12-11T17:00:00Z",
-      "temperature": 2,
+      "temperature": 0.1,
       "wind": 4.8,
       "gust": 14.4,
       "rainProbability": 49,
-      "lowCloud": 94,
-      "symbol": 14
+      "lowCloud": 95,
+      "symbol": 16
     },
     {
       "time": "2026-12-11T18:00:00Z",
-      "temperature": 1.7,
+      "temperature": -0.4,
       "wind": 4.7,
       "gust": 13.6,
       "rainProbability": 49,
       "lowCloud": 95,
-      "symbol": 114
+      "symbol": 116
     },
     {
       "time": "2026-12-11T19:00:00Z",
-      "temperature": 1.4,
+      "temperature": -0.7,
       "wind": 3.8,
       "gust": 13.4,
       "rainProbability": 51,
-      "lowCloud": 94,
-      "symbol": 114
+      "lowCloud": 95,
+      "symbol": 116
     },
     {
       "time": "2026-12-11T20:00:00Z",
-      "temperature": 1.1,
+      "temperature": -1,
       "wind": 3.4,
       "gust": 13.6,
       "rainProbability": 51,
-      "lowCloud": 94,
-      "symbol": 114
+      "lowCloud": 95,
+      "symbol": 116
     },
     {
       "time": "2026-12-11T21:00:00Z",
-      "temperature": 0.8,
+      "temperature": -1.1,
       "wind": 3.8,
       "gust": 12.6,
       "rainProbability": 33,
-      "lowCloud": 94,
+      "lowCloud": 95,
       "symbol": 135
     },
     {
       "time": "2026-12-11T22:00:00Z",
-      "temperature": 0.5,
+      "temperature": -1.1,
       "wind": 3.3,
       "gust": 11.1,
       "rainProbability": 33,
-      "lowCloud": 93,
+      "lowCloud": 95,
       "symbol": 135
     },
     {
       "time": "2026-12-11T23:00:00Z",
-      "temperature": 0.2,
+      "temperature": -1.1,
       "wind": 3.4,
       "gust": 13.4,
       "rainProbability": 33,
-      "lowCloud": 93,
+      "lowCloud": 95,
       "symbol": 135
     },
     {
       "time": "2026-12-12T00:00:00Z",
-      "temperature": -0.1,
+      "temperature": -1.1,
       "wind": 3.1,
       "gust": 11,
       "rainProbability": 31,
-      "lowCloud": 93,
+      "lowCloud": 95,
       "symbol": 135
     },
     {
       "time": "2026-12-12T01:00:00Z",
-      "temperature": -0.4,
+      "temperature": -1.1,
       "wind": 3.1,
       "gust": 11.9,
       "rainProbability": 39,
-      "lowCloud": 91,
+      "lowCloud": 94,
       "symbol": 105
     },
     {
       "time": "2026-12-12T02:00:00Z",
-      "temperature": -0.7,
+      "temperature": -1.1,
       "wind": 3.1,
       "gust": 10.6,
       "rainProbability": 37,
-      "lowCloud": 90,
+      "lowCloud": 93,
       "symbol": 105
     },
     {
       "time": "2026-12-12T03:00:00Z",
-      "temperature": -0.8,
+      "temperature": -1.1,
       "wind": 3.1,
       "gust": 9.9,
       "rainProbability": 18,
-      "lowCloud": 88,
+      "lowCloud": 92,
       "symbol": 135
     },
     {
       "time": "2026-12-12T04:00:00Z",
-      "temperature": -0.8,
+      "temperature": -1.1,
       "wind": 3.1,
       "gust": 11.8,
       "rainProbability": 18,
-      "lowCloud": 87,
+      "lowCloud": 91,
       "symbol": 135
     },
     {
       "time": "2026-12-12T05:00:00Z",
-      "temperature": -0.6,
+      "temperature": -1,
       "wind": 3,
       "gust": 10.7,
       "rainProbability": 18,
-      "lowCloud": 85,
+      "lowCloud": 90,
       "symbol": 135
     },
     {
       "time": "2026-12-12T06:00:00Z",
-      "temperature": -0.2,
+      "temperature": -0.7,
       "wind": 3.2,
       "gust": 11.8,
       "rainProbability": 18,
-      "lowCloud": 84,
+      "lowCloud": 89,
       "symbol": 135
     },
     {
       "time": "2026-12-12T07:00:00Z",
-      "temperature": 0.3,
+      "temperature": -0.4,
       "wind": 2.8,
       "gust": 12.5,
       "rainProbability": 29,
-      "lowCloud": 84,
+      "lowCloud": 89,
       "symbol": 135
     },
     {
       "time": "2026-12-12T08:00:00Z",
-      "temperature": 0.9,
+      "temperature": 0.1,
       "wind": 3.2,
       "gust": 10.9,
       "rainProbability": 27,
-      "lowCloud": 84,
+      "lowCloud": 88,
       "symbol": 135
     },
     {
       "time": "2026-12-12T09:00:00Z",
-      "temperature": 1.4,
+      "temperature": 0.6,
       "wind": 3.9,
       "gust": 11.9,
       "rainProbability": 18,
-      "lowCloud": 84,
+      "lowCloud": 88,
       "symbol": 35
     },
     {
       "time": "2026-12-12T10:00:00Z",
-      "temperature": 1.7,
+      "temperature": 1.2,
       "wind": 4.4,
       "gust": 11.7,
       "rainProbability": 16,
-      "lowCloud": 84,
+      "lowCloud": 88,
       "symbol": 35
     },
     {
       "time": "2026-12-12T11:00:00Z",
-      "temperature": 1.9,
+      "temperature": 1.5,
       "wind": 4.8,
       "gust": 13.2,
       "rainProbability": 16,
-      "lowCloud": 84,
+      "lowCloud": 87,
       "symbol": 35
     },
     {
       "time": "2026-12-12T12:00:00Z",
-      "temperature": 1.9,
+      "temperature": 1.6,
       "wind": 4.5,
       "gust": 13.5,
       "rainProbability": 14,
-      "lowCloud": 84,
-      "symbol": 3
+      "lowCloud": 87,
+      "symbol": 35
     },
     {
       "time": "2026-12-12T13:00:00Z",
-      "temperature": 1.8,
+      "temperature": 1.5,
       "wind": 5.2,
       "gust": 13.1,
       "rainProbability": 24,
-      "lowCloud": 83,
+      "lowCloud": 86,
       "symbol": 3
     },
     {
       "time": "2026-12-12T14:00:00Z",
-      "temperature": 1.5,
+      "temperature": 1,
       "wind": 5.6,
       "gust": 14.4,
       "rainProbability": 22,
-      "lowCloud": 83,
+      "lowCloud": 86,
       "symbol": 3
     },
     {
       "time": "2026-12-12T15:00:00Z",
-      "temperature": 1.1,
+      "temperature": 0.2,
       "wind": 4.8,
       "gust": 13.9,
       "rainProbability": 20,
-      "lowCloud": 82,
+      "lowCloud": 86,
       "symbol": 3
     },
     {
       "time": "2026-12-12T16:00:00Z",
-      "temperature": 0.6,
+      "temperature": -0.5,
       "wind": 4.4,
       "gust": 13.2,
       "rainProbability": 18,
-      "lowCloud": 82,
+      "lowCloud": 85,
       "symbol": 3
     },
     {
       "time": "2026-12-12T17:00:00Z",
-      "temperature": 0.2,
+      "temperature": -1.1,
       "wind": 4.3,
       "gust": 12.7,
       "rainProbability": 22,
-      "lowCloud": 82,
+      "lowCloud": 85,
       "symbol": 3
     },
     {
       "time": "2026-12-12T18:00:00Z",
-      "temperature": -0.2,
+      "temperature": -1.4,
       "wind": 4.5,
       "gust": 12.7,
       "rainProbability": 24,
-      "lowCloud": 81,
+      "lowCloud": 84,
       "symbol": 103
     },
     {
       "time": "2026-12-12T19:00:00Z",
-      "temperature": -0.4,
+      "temperature": -1.6,
       "wind": 3.6,
       "gust": 13.5,
       "rainProbability": 29,
-      "lowCloud": 81,
+      "lowCloud": 83,
       "symbol": 103
     },
     {
       "time": "2026-12-12T20:00:00Z",
-      "temperature": -0.6,
+      "temperature": -1.6,
       "wind": 3.8,
       "gust": 12.9,
       "rainProbability": 29,
-      "lowCloud": 80,
+      "lowCloud": 82,
       "symbol": 103
     },
     {
       "time": "2026-12-12T21:00:00Z",
-      "temperature": -0.8,
+      "temperature": -1.6,
       "wind": 3.7,
       "gust": 12.9,
       "rainProbability": 25,
-      "lowCloud": 80,
+      "lowCloud": 81,
       "symbol": 103
     },
     {
       "time": "2026-12-12T22:00:00Z",
-      "temperature": -0.9,
+      "temperature": -1.6,
       "wind": 3.2,
       "gust": 12.4,
       "rainProbability": 22,
@@ -1752,7 +1752,7 @@
     },
     {
       "time": "2026-12-12T23:00:00Z",
-      "temperature": -1,
+      "temperature": -1.6,
       "wind": 3.4,
       "gust": 12.6,
       "rainProbability": 18,
@@ -1761,191 +1761,191 @@
     },
     {
       "time": "2026-12-13T00:00:00Z",
-      "temperature": -1.1,
+      "temperature": -1.6,
       "wind": 3,
       "gust": 11.5,
       "rainProbability": 20,
-      "lowCloud": 79,
+      "lowCloud": 77,
       "symbol": 103
     },
     {
       "time": "2026-12-13T01:00:00Z",
-      "temperature": -1.2,
+      "temperature": -1.6,
       "wind": 3,
       "gust": 11.3,
       "rainProbability": 25,
-      "lowCloud": 78,
+      "lowCloud": 75,
       "symbol": 103
     },
     {
       "time": "2026-12-13T02:00:00Z",
-      "temperature": -1.3,
+      "temperature": -1.6,
       "wind": 2.9,
       "gust": 11.7,
       "rainProbability": 29,
-      "lowCloud": 78,
+      "lowCloud": 73,
       "symbol": 103
     },
     {
       "time": "2026-12-13T03:00:00Z",
-      "temperature": -1.4,
+      "temperature": -1.6,
       "wind": 2.8,
       "gust": 10.5,
       "rainProbability": 20,
-      "lowCloud": 77,
+      "lowCloud": 71,
       "symbol": 103
     },
     {
       "time": "2026-12-13T04:00:00Z",
-      "temperature": -1.4,
+      "temperature": -1.6,
       "wind": 2.8,
       "gust": 12.7,
       "rainProbability": 20,
-      "lowCloud": 77,
+      "lowCloud": 70,
       "symbol": 103
     },
     {
       "time": "2026-12-13T05:00:00Z",
-      "temperature": -1.3,
+      "temperature": -1.6,
       "wind": 3,
       "gust": 12,
       "rainProbability": 18,
-      "lowCloud": 76,
+      "lowCloud": 68,
       "symbol": 103
     },
     {
       "time": "2026-12-13T06:00:00Z",
-      "temperature": -1,
+      "temperature": -1.6,
       "wind": 2.9,
       "gust": 12.4,
       "rainProbability": 22,
-      "lowCloud": 76,
+      "lowCloud": 66,
       "symbol": 103
     },
     {
       "time": "2026-12-13T07:00:00Z",
-      "temperature": -0.5,
+      "temperature": -1.4,
       "wind": 3,
       "gust": 12.9,
       "rainProbability": 27,
-      "lowCloud": 69,
+      "lowCloud": 60,
       "symbol": 103
     },
     {
       "time": "2026-12-13T08:00:00Z",
-      "temperature": 0.2,
+      "temperature": -0.9,
       "wind": 4,
       "gust": 12.7,
       "rainProbability": 27,
-      "lowCloud": 63,
+      "lowCloud": 55,
       "symbol": 103
     },
     {
       "time": "2026-12-13T09:00:00Z",
-      "temperature": 1,
+      "temperature": -0.2,
       "wind": 3.6,
       "gust": 12.5,
       "rainProbability": 24,
-      "lowCloud": 56,
-      "symbol": 3
-    },
-    {
-      "time": "2026-12-13T10:00:00Z",
-      "temperature": 1.7,
-      "wind": 4.1,
-      "gust": 12.9,
-      "rainProbability": 25,
       "lowCloud": 50,
       "symbol": 3
     },
     {
-      "time": "2026-12-13T11:00:00Z",
-      "temperature": 2.3,
-      "wind": 4.8,
-      "gust": 13.8,
-      "rainProbability": 24,
-      "lowCloud": 43,
-      "symbol": 3
-    },
-    {
-      "time": "2026-12-13T12:00:00Z",
-      "temperature": 2.6,
-      "wind": 5.1,
-      "gust": 14.6,
-      "rainProbability": 22,
-      "lowCloud": 37,
-      "symbol": 3
-    },
-    {
-      "time": "2026-12-13T13:00:00Z",
-      "temperature": 2.6,
-      "wind": 4.7,
-      "gust": 13.9,
-      "rainProbability": 27,
-      "lowCloud": 39,
-      "symbol": 3
-    },
-    {
-      "time": "2026-12-13T14:00:00Z",
-      "temperature": 2.2,
-      "wind": 5.2,
-      "gust": 14.4,
-      "rainProbability": 29,
-      "lowCloud": 42,
-      "symbol": 3
-    },
-    {
-      "time": "2026-12-13T15:00:00Z",
-      "temperature": 1.7,
-      "wind": 5,
-      "gust": 13.9,
-      "rainProbability": 24,
+      "time": "2026-12-13T10:00:00Z",
+      "temperature": 0.6,
+      "wind": 4.1,
+      "gust": 12.9,
+      "rainProbability": 25,
       "lowCloud": 44,
       "symbol": 3
     },
     {
+      "time": "2026-12-13T11:00:00Z",
+      "temperature": 1.4,
+      "wind": 4.8,
+      "gust": 13.8,
+      "rainProbability": 24,
+      "lowCloud": 39,
+      "symbol": 3
+    },
+    {
+      "time": "2026-12-13T12:00:00Z",
+      "temperature": 2,
+      "wind": 5.1,
+      "gust": 14.6,
+      "rainProbability": 22,
+      "lowCloud": 34,
+      "symbol": 2
+    },
+    {
+      "time": "2026-12-13T13:00:00Z",
+      "temperature": 2.2,
+      "wind": 4.7,
+      "gust": 13.9,
+      "rainProbability": 27,
+      "lowCloud": 35,
+      "symbol": 2
+    },
+    {
+      "time": "2026-12-13T14:00:00Z",
+      "temperature": 2,
+      "wind": 5.2,
+      "gust": 14.4,
+      "rainProbability": 29,
+      "lowCloud": 36,
+      "symbol": 2
+    },
+    {
+      "time": "2026-12-13T15:00:00Z",
+      "temperature": 1.4,
+      "wind": 5,
+      "gust": 13.9,
+      "rainProbability": 24,
+      "lowCloud": 38,
+      "symbol": 2
+    },
+    {
       "time": "2026-12-13T16:00:00Z",
-      "temperature": 1,
+      "temperature": 0.7,
       "wind": 4.9,
       "gust": 13.7,
       "rainProbability": 24,
-      "lowCloud": 47,
-      "symbol": 3
+      "lowCloud": 39,
+      "symbol": 2
     },
     {
       "time": "2026-12-13T17:00:00Z",
-      "temperature": 0.3,
+      "temperature": 0,
       "wind": 4.5,
       "gust": 13.2,
       "rainProbability": 22,
-      "lowCloud": 49,
-      "symbol": 3
+      "lowCloud": 41,
+      "symbol": 2
     },
     {
       "time": "2026-12-13T18:00:00Z",
-      "temperature": -0.2,
+      "temperature": -0.5,
       "wind": 4.4,
       "gust": 14.4,
       "rainProbability": 22,
-      "lowCloud": 52,
-      "symbol": 103
+      "lowCloud": 42,
+      "symbol": 102
     },
     {
       "time": "2026-12-13T19:00:00Z",
-      "temperature": -0.6,
+      "temperature": -0.8,
       "wind": 4.1,
       "gust": 11.9,
       "rainProbability": 25,
-      "lowCloud": 53,
-      "symbol": 103
+      "lowCloud": 45,
+      "symbol": 102
     },
     {
       "time": "2026-12-13T20:00:00Z",
-      "temperature": -0.8,
+      "temperature": -0.9,
       "wind": 3.9,
       "gust": 13.7,
       "rainProbability": 27,
-      "lowCloud": 54,
+      "lowCloud": 47,
       "symbol": 103
     },
     {
@@ -1954,7 +1954,7 @@
       "wind": 3.3,
       "gust": 12.5,
       "rainProbability": 25,
-      "lowCloud": 55,
+      "lowCloud": 50,
       "symbol": 103
     },
     {
@@ -1963,21 +1963,21 @@
       "wind": 3.3,
       "gust": 12.2,
       "rainProbability": 27,
-      "lowCloud": 56,
+      "lowCloud": 53,
       "symbol": 103
     },
     {
       "time": "2026-12-13T23:00:00Z",
-      "temperature": -1,
+      "temperature": -0.9,
       "wind": 3.3,
       "gust": 10.6,
       "rainProbability": 27,
-      "lowCloud": 57,
+      "lowCloud": 55,
       "symbol": 103
     },
     {
       "time": "2026-12-14T00:00:00Z",
-      "temperature": -1,
+      "temperature": -0.9,
       "wind": 3.1,
       "gust": 13.9,
       "rainProbability": 27,
