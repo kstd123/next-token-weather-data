@@ -1,8 +1,8 @@
 {
   "version": 1,
   "pointId": "392000",
-  "run": "202612061200",
-  "generatedAt": "2026-12-06T12:15:38.503Z",
+  "run": "202612061400",
+  "generatedAt": "2026-12-06T14:15:41.164Z",
   "hours": [
     {
       "time": "2026-12-05T21:00:00Z",
@@ -142,83 +142,83 @@
     {
       "time": "2026-12-06T12:00:00Z",
       "temperature": 4.5,
-      "wind": 0.9,
-      "gust": 3.9,
+      "wind": 0.7,
+      "gust": 11.6,
       "rainProbability": 0,
       "lowCloud": 4,
       "symbol": 3
     },
     {
       "time": "2026-12-06T13:00:00Z",
-      "temperature": 4.8,
-      "wind": 1.9,
-      "gust": 4.4,
+      "temperature": 5,
+      "wind": 2.8,
+      "gust": 11.4,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 3
     },
     {
       "time": "2026-12-06T14:00:00Z",
-      "temperature": 4.3,
-      "wind": 0.9,
-      "gust": 7.8,
+      "temperature": 4.8,
+      "wind": 3,
+      "gust": 6.5,
       "rainProbability": 0,
       "lowCloud": 0,
-      "symbol": 2
+      "symbol": 3
     },
     {
       "time": "2026-12-06T15:00:00Z",
-      "temperature": 3.6,
-      "wind": 0.8,
-      "gust": 9.8,
+      "temperature": 3.5,
+      "wind": 3.4,
+      "gust": 6.6,
+      "rainProbability": 0,
+      "lowCloud": 0,
+      "symbol": 3
+    },
+    {
+      "time": "2026-12-06T16:00:00Z",
+      "temperature": 2.8,
+      "wind": 2.2,
+      "gust": 6.5,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 2
     },
     {
-      "time": "2026-12-06T16:00:00Z",
-      "temperature": 2.7,
-      "wind": 2.4,
-      "gust": 9.1,
-      "rainProbability": 0,
-      "lowCloud": 0,
-      "symbol": 1
-    },
-    {
       "time": "2026-12-06T17:00:00Z",
-      "temperature": 1.8,
-      "wind": 4,
-      "gust": 8.4,
+      "temperature": 2,
+      "wind": 1.7,
+      "gust": 6.6,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 1
     },
     {
       "time": "2026-12-06T18:00:00Z",
-      "temperature": 1,
-      "wind": 7.9,
-      "gust": 19.6,
+      "temperature": 1.3,
+      "wind": 2.9,
+      "gust": 7.3,
       "rainProbability": 0,
       "lowCloud": 0,
       "symbol": 101
     },
     {
       "time": "2026-12-06T19:00:00Z",
-      "temperature": 0.2,
-      "wind": 7.7,
-      "gust": 19.1,
+      "temperature": 0.6,
+      "wind": 4,
+      "gust": 7.9,
       "rainProbability": 0,
       "lowCloud": 0,
-      "symbol": 101
+      "symbol": 102
     },
     {
       "time": "2026-12-06T20:00:00Z",
-      "temperature": -0.3,
+      "temperature": -0.1,
       "wind": 7.7,
       "gust": 18.9,
       "rainProbability": 0,
       "lowCloud": 0,
-      "symbol": 126
+      "symbol": 102
     },
     {
       "time": "2026-12-06T21:00:00Z",
@@ -227,7 +227,7 @@
       "gust": 17.3,
       "rainProbability": 0,
       "lowCloud": 0,
-      "symbol": 126
+      "symbol": 102
     },
     {
       "time": "2026-12-06T22:00:00Z",
@@ -258,7 +258,7 @@
     },
     {
       "time": "2026-12-07T01:00:00Z",
-      "temperature": -3,
+      "temperature": -2.9,
       "wind": 6.3,
       "gust": 19.1,
       "rainProbability": 0,
@@ -276,7 +276,7 @@
     },
     {
       "time": "2026-12-07T03:00:00Z",
-      "temperature": -4,
+      "temperature": -3.9,
       "wind": 6.3,
       "gust": 20.4,
       "rainProbability": 0,
@@ -285,7 +285,7 @@
     },
     {
       "time": "2026-12-07T04:00:00Z",
-      "temperature": -4.2,
+      "temperature": -4.1,
       "wind": 7,
       "gust": 19.4,
       "rainProbability": 0,
@@ -294,7 +294,7 @@
     },
     {
       "time": "2026-12-07T05:00:00Z",
-      "temperature": -4,
+      "temperature": -3.9,
       "wind": 7.4,
       "gust": 21.1,
       "rainProbability": 0,
@@ -312,7 +312,7 @@
     },
     {
       "time": "2026-12-07T07:00:00Z",
-      "temperature": -2.5,
+      "temperature": -2.4,
       "wind": 7.2,
       "gust": 20.5,
       "rainProbability": 0,
@@ -321,7 +321,7 @@
     },
     {
       "time": "2026-12-07T08:00:00Z",
-      "temperature": -1.2,
+      "temperature": -1.1,
       "wind": 7.9,
       "gust": 19,
       "rainProbability": 0,
